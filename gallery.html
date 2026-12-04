@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Wanderly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">WANDERLY<span>.</span></a>
+  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="stories.html">Travel Stories</a>
+    <a class="active" href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="page-banner">
+  <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+  <h1>Captured <i>memories.</i></h1>
+  <p>Some moments deserve to stay forever.</p>
+</section>
+
+<section class="section">
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Mountain landscape">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Tropical beach">
+    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Italian village">
+    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain peaks">
+    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900" alt="Paris">
+    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Bali">
+    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Santorini">
+    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900" alt="Maldives">
+  </div>
+  <p class="gallery-hint">CLICK ANY IMAGE TO VIEW IT</p>
+</section>
+
+<div class="lightbox" id="lightbox" aria-label="Image preview" aria-modal="true" role="dialog">
+  <button class="lightbox-close" aria-label="Close image">&times;</button>
+  <img id="lightboxImage" src="" alt="Selected travel photograph">
+</div>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo">WANDERLY<span>.</span></a>
+  <p>Collect moments, not things.</p>
+  <p>© 2026 Wanderly.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
