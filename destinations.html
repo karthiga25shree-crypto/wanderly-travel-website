@@ -1,86 +1,92 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Destinations | Wanderly</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations | Wanderly</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="navbar">
-  <a href="index.html" class="logo">WANDERLY<span>.</span></a>
-  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-  <nav class="nav-links">
-    <a href="index.html">Home</a>
-    <a class="active" href="destinations.html">Destinations</a>
-    <a href="stories.html">Travel Stories</a>
-    <a href="gallery.html">Gallery</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<a href="index.html" class="logo">WANDERLY<span>.</span></a>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle">🌙</button>
+<button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+</div>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a class="active" href="destinations.html">Destinations</a>
+<a href="stories.html">Travel Stories</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
 </header>
 
-<main>
 <section class="page-banner">
-  <p class="eyebrow">EXPLORE THE WORLD</p>
-  <h1>Find your next <i>escape.</i></h1>
-  <p>Beautiful places. Unforgettable experiences.</p>
+<p class="eyebrow">EXPLORE THE WORLD</p>
+<h1>Find your next <i>escape.</i></h1>
+<p>Beautiful places. Unforgettable experiences.</p>
 </section>
 
 <section class="section">
-  <div class="search-box">
-    <input type="search" id="destinationSearch" placeholder="Search destinations...">
-  </div>
 
-  <div class="filters">
-    <button class="filter-btn active" data-filter="all">All places</button>
-    <button class="filter-btn" data-filter="beach">Beaches</button>
-    <button class="filter-btn" data-filter="nature">Nature</button>
-    <button class="filter-btn" data-filter="city">Cities</button>
-  </div>
+<div class="search-box">
+<input type="search" id="destinationSearch" placeholder="🔍 Search destinations or countries...">
+</div>
 
-  <div class="destination-grid" id="destinationGrid">
+<div class="filters">
+<button class="filter-btn active" data-filter="all">All Places</button>
+<button class="filter-btn" data-filter="beach">Beaches</button>
+<button class="filter-btn" data-filter="nature">Nature</button>
+<button class="filter-btn" data-filter="city">Cities</button>
+<button class="filter-btn" data-filter="wishlist">❤️ My Wishlist</button>
+</div>
 
-    <article class="destination-card" data-category="beach">
-      <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Santorini">
-      <div class="card-overlay"><span>GREECE · BEACH</span><h3>Santorini</h3></div>
-    </article>
+<p class="wishlist-info"><span id="wishlistCount">0</span> Favourite Destinations Saved</p>
 
-    <article class="destination-card" data-category="nature">
-      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Bali">
-      <div class="card-overlay"><span>INDONESIA · NATURE</span><h3>Bali</h3></div>
-    </article>
+<div class="destination-grid" id="destinationGrid">
 
-    <article class="destination-card" data-category="city">
-      <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Italy">
-      <div class="card-overlay"><span>ITALY · CITY</span><h3>Amalfi Coast</h3></div>
-    </article>
+<article class="destination-card" data-category="beach" data-name="Santorini" data-country="Greece">
+<img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Santorini">
+<div class="card-overlay"><span>GREECE · BEACH</span><h3>Santorini</h3></div>
+</article>
 
-    <article class="destination-card" data-category="nature">
-      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountains">
-      <div class="card-overlay"><span>SWITZERLAND · NATURE</span><h3>Swiss Alps</h3></div>
-    </article>
+<article class="destination-card" data-category="nature" data-name="Bali" data-country="Indonesia">
+<img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Bali">
+<div class="card-overlay"><span>INDONESIA · NATURE</span><h3>Bali</h3></div>
+</article>
 
-    <article class="destination-card" data-category="city">
-      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900" alt="Paris">
-      <div class="card-overlay"><span>FRANCE · CITY</span><h3>Paris</h3></div>
-    </article>
+<article class="destination-card" data-category="city" data-name="Amalfi Coast" data-country="Italy">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Amalfi Coast">
+<div class="card-overlay"><span>ITALY · CITY</span><h3>Amalfi Coast</h3></div>
+</article>
 
-    <article class="destination-card" data-category="beach">
-      <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900" alt="Maldives">
-      <div class="card-overlay"><span>MALDIVES · BEACH</span><h3>Maldives</h3></div>
-    </article>
+<article class="destination-card" data-category="nature" data-name="Swiss Alps" data-country="Switzerland">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Swiss Alps">
+<div class="card-overlay"><span>SWITZERLAND · NATURE</span><h3>Swiss Alps</h3></div>
+</article>
 
-  </div>
-  <p id="noResults" class="empty-message" hidden>No destinations found. Try another search.</p>
+<article class="destination-card" data-category="city" data-name="Paris" data-country="France">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900" alt="Paris">
+<div class="card-overlay"><span>FRANCE · CITY</span><h3>Paris</h3></div>
+</article>
+
+<article class="destination-card" data-category="beach" data-name="Maldives" data-country="Maldives">
+<img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900" alt="Maldives">
+<div class="card-overlay"><span>MALDIVES · BEACH</span><h3>Maldives</h3></div>
+</article>
+
+</div>
+
+<p id="noResults" class="empty-message" hidden>No destinations found.</p>
+
 </section>
-</main>
 
 <footer class="footer">
-  <a href="index.html" class="logo">WANDERLY<span>.</span></a>
-  <p>Collect moments, not things.</p>
-  <p>© 2026 Wanderly.</p>
+<a href="index.html" class="logo">WANDERLY<span>.</span></a>
+<p>Collect moments, not things.</p>
+<p>© 2026 Wanderly.</p>
 </footer>
 
 <script src="script.js"></script>
