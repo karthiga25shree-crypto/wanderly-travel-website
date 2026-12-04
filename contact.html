@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Wanderly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">WANDERLY<span>.</span></a>
+  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="stories.html">Travel Stories</a>
+    <a href="gallery.html">Gallery</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="page-banner">
+  <p class="eyebrow">LET'S CONNECT</p>
+  <h1>Every connection starts <i>somewhere.</i></h1>
+  <p>Have a travel story or a destination to recommend? Let's talk.</p>
+</section>
+
+<section class="section contact-section">
+  <div class="contact-info">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>Let's make<br><i>memories.</i></h2>
+    <p class="description">I'd love to hear about your adventures, travel experiences and dream destinations.</p>
+    <p><strong>Email</strong><br>hello@wanderly.example</p>
+    <p><strong>Explore</strong><br>Follow your curiosity. Discover the world.</p>
+  </div>
+
+  <form id="contactForm" class="contact-form">
+    <label for="name">Your name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label for="email">Your email</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" placeholder="What would you like to discuss?" required>
+
+    <label for="message">Your message</label>
+    <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+    <button class="btn" type="submit">SEND MESSAGE ↗</button>
+    <p id="formMessage" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo">WANDERLY<span>.</span></a>
+  <p>Collect moments, not things.</p>
+  <p>© 2026 Wanderly.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
